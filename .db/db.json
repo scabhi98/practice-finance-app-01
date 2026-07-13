@@ -1,0 +1,1423 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john.doe@taskflow.com",
+      "role": "Admin",
+      "department": "Engineering",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=John",
+      "joinDate": "2023-01-15",
+      "settings": {
+        "theme": "dark",
+        "notifications": true,
+        "language": "en",
+        "timezone": "Asia/Kolkata",
+        "defaultView": "dashboard",
+        "itemsPerPage": 10
+      }
+    },
+    {
+      "id": 2,
+      "name": "Sarah Chen",
+      "email": "sarah.chen@taskflow.com",
+      "role": "Project Manager",
+      "department": "Management",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
+      "joinDate": "2023-02-10",
+      "settings": {
+        "theme": "light",
+        "notifications": true,
+        "language": "en",
+        "timezone": "America/New_York",
+        "defaultView": "kanban",
+        "itemsPerPage": 15
+      }
+    },
+    {
+      "id": 3,
+      "name": "Alex Rodriguez",
+      "email": "alex.rodriguez@taskflow.com",
+      "role": "Senior Developer",
+      "department": "Engineering",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex",
+      "joinDate": "2023-01-20",
+      "settings": {
+        "theme": "dark",
+        "notifications": true,
+        "language": "en",
+        "timezone": "Europe/London",
+        "defaultView": "list",
+        "itemsPerPage": 20
+      }
+    },
+    {
+      "id": 4,
+      "name": "Emily Watson",
+      "email": "emily.watson@taskflow.com",
+      "role": "UI/UX Designer",
+      "department": "Design",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Emily",
+      "joinDate": "2023-03-05",
+      "settings": {
+        "theme": "light",
+        "notifications": true,
+        "language": "en",
+        "timezone": "America/Los_Angeles",
+        "defaultView": "dashboard",
+        "itemsPerPage": 12
+      }
+    },
+    {
+      "id": 5,
+      "name": "Michael Park",
+      "email": "michael.park@taskflow.com",
+      "role": "QA Engineer",
+      "department": "Quality Assurance",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Michael",
+      "joinDate": "2023-03-15",
+      "settings": {
+        "theme": "dark",
+        "notifications": true,
+        "language": "en",
+        "timezone": "Asia/Tokyo",
+        "defaultView": "kanban",
+        "itemsPerPage": 10
+      }
+    },
+    {
+      "id": 6,
+      "name": "Lisa Thompson",
+      "email": "lisa.thompson@taskflow.com",
+      "role": "Product Owner",
+      "department": "Product",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Lisa",
+      "joinDate": "2023-02-01",
+      "settings": {
+        "theme": "light",
+        "notifications": true,
+        "language": "en",
+        "timezone": "America/Chicago",
+        "defaultView": "dashboard",
+        "itemsPerPage": 15
+      }
+    }
+  ],
+  "teams": [
+    {
+      "id": 1,
+      "name": "Backend Team",
+      "description": "Core backend development team",
+      "members": [1, 3],
+      "lead": 1,
+      "createdAt": "2023-01-10T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Frontend Team",
+      "description": "Frontend and UI development",
+      "members": [3, 4],
+      "lead": 4,
+      "createdAt": "2023-01-12T08:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "QA Team",
+      "description": "Quality assurance and testing",
+      "members": [5],
+      "lead": 5,
+      "createdAt": "2023-03-10T08:00:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Product Team",
+      "description": "Product management and strategy",
+      "members": [2, 6],
+      "lead": 6,
+      "createdAt": "2023-02-01T08:00:00Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "TaskFlow Platform",
+      "description": "Main task management platform redesign",
+      "status": "Active",
+      "owner": 6,
+      "team": 1,
+      "startDate": "2023-06-01T00:00:00Z",
+      "endDate": "2024-12-31T23:59:59Z",
+      "progress": 65,
+      "createdAt": "2023-05-15T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Mobile App",
+      "description": "iOS and Android mobile applications",
+      "status": "Active",
+      "owner": 6,
+      "team": 2,
+      "startDate": "2023-07-01T00:00:00Z",
+      "endDate": "2024-06-30T23:59:59Z",
+      "progress": 45,
+      "createdAt": "2023-06-20T11:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "API Integration",
+      "description": "Third-party API integrations and webhooks",
+      "status": "Active",
+      "owner": 1,
+      "team": 1,
+      "startDate": "2023-08-01T00:00:00Z",
+      "endDate": "2024-02-29T23:59:59Z",
+      "progress": 80,
+      "createdAt": "2023-07-10T09:15:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Security Audit",
+      "description": "Comprehensive security review and improvements",
+      "status": "Planning",
+      "owner": 1,
+      "team": 1,
+      "startDate": "2024-01-01T00:00:00Z",
+      "endDate": "2024-03-31T23:59:59Z",
+      "progress": 10,
+      "createdAt": "2023-12-01T14:30:00Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Setup project repository",
+      "description": "Initialize git repository with proper branching strategy and CI/CD pipeline configuration",
+      "priority": "High",
+      "status": "Completed",
+      "assigneeId": 3,
+      "reporterId": 1,
+      "projectId": 1,
+      "storyPoints": 3,
+      "estimatedHours": 4,
+      "loggedHours": 4.5,
+      "createdAt": "2023-06-01T08:00:00Z",
+      "updatedAt": "2023-06-05T16:30:00Z",
+      "dueDate": "2023-06-05T23:59:59Z",
+      "tags": ["setup", "devops", "infrastructure"],
+      "attachments": [],
+      "comments": [
+        {
+          "id": 1,
+          "author": 3,
+          "content": "Repository setup completed with main, develop, and feature branches",
+          "timestamp": "2023-06-05T16:20:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Create git repository", "completed": true},
+        {"item": "Setup branch protection rules", "completed": true},
+        {"item": "Configure CI/CD", "completed": true}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Design database schema",
+      "description": "Create comprehensive ERD and define table structures for core features",
+      "priority": "High",
+      "status": "Completed",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 16,
+      "loggedHours": 18,
+      "createdAt": "2023-06-02T08:00:00Z",
+      "updatedAt": "2023-06-15T14:00:00Z",
+      "dueDate": "2023-06-15T23:59:59Z",
+      "tags": ["database", "design", "backend"],
+      "attachments": [
+        {"id": 1, "name": "database_erd.pdf", "url": "https://example.com/erd.pdf", "uploadedAt": "2023-06-10T10:00:00Z"}
+      ],
+      "comments": [
+        {
+          "id": 1,
+          "author": 6,
+          "content": "Please include audit tables for compliance",
+          "timestamp": "2023-06-05T12:00:00Z"
+        },
+        {
+          "id": 2,
+          "author": 3,
+          "content": "Audit tables added. ERD updated in attachment.",
+          "timestamp": "2023-06-15T14:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Create ERD diagram", "completed": true},
+        {"item": "Define table structures", "completed": true},
+        {"item": "Setup indexes", "completed": true},
+        {"item": "Review with team", "completed": true}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Implement user authentication",
+      "description": "Build JWT-based authentication system with OAuth2 support",
+      "priority": "High",
+      "status": "Completed",
+      "assigneeId": 3,
+      "reporterId": 1,
+      "projectId": 1,
+      "storyPoints": 13,
+      "estimatedHours": 24,
+      "loggedHours": 26,
+      "createdAt": "2023-06-10T08:00:00Z",
+      "updatedAt": "2023-07-02T11:30:00Z",
+      "dueDate": "2023-07-05T23:59:59Z",
+      "tags": ["authentication", "security", "backend"],
+      "attachments": [],
+      "comments": [
+        {
+          "id": 1,
+          "author": 5,
+          "content": "Need test coverage for edge cases",
+          "timestamp": "2023-06-28T09:00:00Z"
+        },
+        {
+          "id": 2,
+          "author": 3,
+          "content": "Added comprehensive test suite covering all scenarios",
+          "timestamp": "2023-07-02T11:30:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Implement JWT token generation", "completed": true},
+        {"item": "Setup OAuth2 providers", "completed": true},
+        {"item": "Create password reset flow", "completed": true},
+        {"item": "Write unit tests", "completed": true}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Create REST API endpoints",
+      "description": "Develop RESTful API for task management with proper pagination and filtering",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 21,
+      "estimatedHours": 32,
+      "loggedHours": 22,
+      "createdAt": "2023-06-20T08:00:00Z",
+      "updatedAt": "2024-01-10T15:00:00Z",
+      "dueDate": "2024-01-15T23:59:59Z",
+      "tags": ["api", "backend", "rest"],
+      "attachments": [
+        {"id": 1, "name": "api_documentation.md", "url": "https://example.com/api.md", "uploadedAt": "2023-07-20T14:00:00Z"}
+      ],
+      "comments": [
+        {
+          "id": 1,
+          "author": 2,
+          "content": "Please ensure backward compatibility with v1",
+          "timestamp": "2023-07-05T10:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "GET /tasks endpoint", "completed": true},
+        {"item": "POST /tasks endpoint", "completed": true},
+        {"item": "PUT /tasks/:id endpoint", "completed": true},
+        {"item": "DELETE /tasks/:id endpoint", "completed": false},
+        {"item": "Add filtering and sorting", "completed": true},
+        {"item": "Implement pagination", "completed": false}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Setup caching layer",
+      "description": "Implement Redis caching for improved performance",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 1,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 16,
+      "loggedHours": 12,
+      "createdAt": "2023-07-01T08:00:00Z",
+      "updatedAt": "2024-01-08T10:30:00Z",
+      "dueDate": "2024-01-20T23:59:59Z",
+      "tags": ["cache", "performance", "backend"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Setup Redis cluster", "completed": true},
+        {"item": "Implement cache invalidation strategy", "completed": true},
+        {"item": "Add monitoring", "completed": false}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Create frontend components library",
+      "description": "Build reusable React components for common UI patterns",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 2,
+      "storyPoints": 13,
+      "estimatedHours": 26,
+      "loggedHours": 20,
+      "createdAt": "2023-07-05T08:00:00Z",
+      "updatedAt": "2024-01-09T14:20:00Z",
+      "dueDate": "2024-01-25T23:59:59Z",
+      "tags": ["frontend", "components", "react"],
+      "attachments": [
+        {"id": 1, "name": "component_design.sketch", "url": "https://example.com/design.sketch", "uploadedAt": "2023-07-10T11:00:00Z"}
+      ],
+      "comments": [
+        {
+          "id": 1,
+          "author": 3,
+          "content": "Need TypeScript types for all components",
+          "timestamp": "2023-07-20T09:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Button component", "completed": true},
+        {"item": "Card component", "completed": true},
+        {"item": "Form components", "completed": true},
+        {"item": "Modal component", "completed": false},
+        {"item": "TypeScript definitions", "completed": false}
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Design dashboard layout",
+      "description": "Create mockups and wireframes for main dashboard interface",
+      "priority": "High",
+      "status": "Completed",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 5,
+      "estimatedHours": 10,
+      "loggedHours": 10,
+      "createdAt": "2023-06-15T08:00:00Z",
+      "updatedAt": "2023-06-28T15:00:00Z",
+      "dueDate": "2023-06-28T23:59:59Z",
+      "tags": ["design", "ui", "ux"],
+      "attachments": [
+        {"id": 1, "name": "dashboard_mockups.fig", "url": "https://example.com/mockups.fig", "uploadedAt": "2023-06-25T10:00:00Z"}
+      ],
+      "comments": [
+        {
+          "id": 1,
+          "author": 6,
+          "content": "Love the layout! Minor tweaks needed on the sidebar",
+          "timestamp": "2023-06-26T11:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Create wireframes", "completed": true},
+        {"item": "Design mockups", "completed": true},
+        {"item": "Get stakeholder approval", "completed": true}
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Implement dashboard page",
+      "description": "Build React component for main dashboard with real data",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 13,
+      "estimatedHours": 20,
+      "loggedHours": 15,
+      "createdAt": "2023-07-10T08:00:00Z",
+      "updatedAt": "2024-01-10T12:00:00Z",
+      "dueDate": "2024-01-22T23:59:59Z",
+      "tags": ["frontend", "react", "dashboard"],
+      "attachments": [],
+      "comments": [
+        {
+          "id": 1,
+          "author": 3,
+          "content": "API endpoints are ready for integration",
+          "timestamp": "2023-07-15T14:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Setup component structure", "completed": true},
+        {"item": "Integrate with API", "completed": true},
+        {"item": "Add real-time updates", "completed": false},
+        {"item": "Performance optimization", "completed": false}
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Setup testing framework",
+      "description": "Configure Jest, React Testing Library, and E2E testing setup",
+      "priority": "Medium",
+      "status": "Completed",
+      "assigneeId": 5,
+      "reporterId": 1,
+      "projectId": 1,
+      "storyPoints": 5,
+      "estimatedHours": 8,
+      "loggedHours": 7.5,
+      "createdAt": "2023-06-05T08:00:00Z",
+      "updatedAt": "2023-06-15T16:30:00Z",
+      "dueDate": "2023-06-15T23:59:59Z",
+      "tags": ["testing", "qa", "setup"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Install Jest and dependencies", "completed": true},
+        {"item": "Setup React Testing Library", "completed": true},
+        {"item": "Configure Cypress for E2E", "completed": true}
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Write backend unit tests",
+      "description": "Create comprehensive unit tests for API endpoints and database operations",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 5,
+      "reporterId": 1,
+      "projectId": 1,
+      "storyPoints": 13,
+      "estimatedHours": 20,
+      "loggedHours": 18,
+      "createdAt": "2023-07-15T08:00:00Z",
+      "updatedAt": "2024-01-09T11:00:00Z",
+      "dueDate": "2024-01-30T23:59:59Z",
+      "tags": ["testing", "backend", "qa"],
+      "attachments": [],
+      "comments": [
+        {
+          "id": 1,
+          "author": 3,
+          "content": "Please test error scenarios thoroughly",
+          "timestamp": "2023-07-20T09:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Authentication tests", "completed": true},
+        {"item": "Task API tests", "completed": true},
+        {"item": "Database tests", "completed": true},
+        {"item": "Error handling tests", "completed": false}
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Create test data fixtures",
+      "description": "Setup realistic test data for QA and staging environments",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 5,
+      "reporterId": 1,
+      "projectId": 1,
+      "storyPoints": 5,
+      "estimatedHours": 10,
+      "loggedHours": 7,
+      "createdAt": "2023-08-01T08:00:00Z",
+      "updatedAt": "2024-01-05T10:00:00Z",
+      "dueDate": "2024-02-01T23:59:59Z",
+      "tags": ["testing", "qa", "data"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "User data fixtures", "completed": true},
+        {"item": "Task data fixtures", "completed": true},
+        {"item": "Project fixtures", "completed": false}
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Fix login form validation",
+      "description": "Add proper validation and error messages to login form",
+      "priority": "Medium",
+      "status": "Completed",
+      "assigneeId": 4,
+      "reporterId": 5,
+      "projectId": 1,
+      "storyPoints": 3,
+      "estimatedHours": 4,
+      "loggedHours": 3.5,
+      "createdAt": "2024-01-02T08:00:00Z",
+      "updatedAt": "2024-01-04T14:00:00Z",
+      "dueDate": "2024-01-05T23:59:59Z",
+      "tags": ["bug", "frontend", "form"],
+      "attachments": [],
+      "comments": [
+        {
+          "id": 1,
+          "author": 5,
+          "content": "Verified validation works correctly",
+          "timestamp": "2024-01-04T14:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Add email validation", "completed": true},
+        {"item": "Add password validation", "completed": true},
+        {"item": "Add error messages", "completed": true}
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Optimize bundle size",
+      "description": "Reduce production bundle size through code splitting and lazy loading",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 4,
+      "reporterId": 2,
+      "projectId": 2,
+      "storyPoints": 8,
+      "estimatedHours": 12,
+      "loggedHours": 8,
+      "createdAt": "2023-11-15T08:00:00Z",
+      "updatedAt": "2024-01-08T16:30:00Z",
+      "dueDate": "2024-02-15T23:59:59Z",
+      "tags": ["performance", "frontend"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Analyze current bundle", "completed": true},
+        {"item": "Implement code splitting", "completed": true},
+        {"item": "Setup lazy loading", "completed": false}
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Implement notification system",
+      "description": "Build real-time notification system with WebSocket support",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 13,
+      "estimatedHours": 24,
+      "loggedHours": 16,
+      "createdAt": "2023-09-01T08:00:00Z",
+      "updatedAt": "2024-01-09T13:00:00Z",
+      "dueDate": "2024-02-01T23:59:59Z",
+      "tags": ["backend", "websocket", "realtime"],
+      "attachments": [],
+      "comments": [
+        {
+          "id": 1,
+          "author": 2,
+          "content": "Consider scalability for thousands of concurrent users",
+          "timestamp": "2023-09-10T10:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Setup WebSocket server", "completed": true},
+        {"item": "Implement notification queue", "completed": true},
+        {"item": "Add persistence", "completed": false}
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Design notification UI",
+      "description": "Create notification center UI with filtering and preferences",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 12,
+      "loggedHours": 9,
+      "createdAt": "2023-09-15T08:00:00Z",
+      "updatedAt": "2024-01-10T11:00:00Z",
+      "dueDate": "2024-02-05T23:59:59Z",
+      "tags": ["design", "ui", "frontend"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Create wireframes", "completed": true},
+        {"item": "Design mockups", "completed": true},
+        {"item": "User testing", "completed": false}
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Build notification preferences page",
+      "description": "Allow users to customize notification settings",
+      "priority": "Medium",
+      "status": "Not Started",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 5,
+      "estimatedHours": 8,
+      "loggedHours": 0,
+      "createdAt": "2023-10-01T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-02-10T23:59:59Z",
+      "tags": ["frontend", "settings"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Design settings interface", "completed": false},
+        {"item": "Implement toggles", "completed": false},
+        {"item": "Add email preferences", "completed": false}
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Setup Docker containers",
+      "description": "Containerize application for easier deployment",
+      "priority": "High",
+      "status": "Completed",
+      "assigneeId": 3,
+      "reporterId": 1,
+      "projectId": 3,
+      "storyPoints": 8,
+      "estimatedHours": 12,
+      "loggedHours": 13,
+      "createdAt": "2023-08-01T08:00:00Z",
+      "updatedAt": "2023-08-15T15:30:00Z",
+      "dueDate": "2023-08-15T23:59:59Z",
+      "tags": ["devops", "docker", "deployment"],
+      "attachments": [
+        {"id": 1, "name": "Dockerfile", "url": "https://example.com/Dockerfile", "uploadedAt": "2023-08-10T14:00:00Z"}
+      ],
+      "comments": [],
+      "checklist": [
+        {"item": "Create Dockerfile", "completed": true},
+        {"item": "Setup docker-compose", "completed": true},
+        {"item": "Test containers", "completed": true}
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Implement file upload feature",
+      "description": "Allow users to upload attachments with S3 integration",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 16,
+      "loggedHours": 12,
+      "createdAt": "2023-09-20T08:00:00Z",
+      "updatedAt": "2024-01-07T14:00:00Z",
+      "dueDate": "2024-02-10T23:59:59Z",
+      "tags": ["backend", "storage", "s3"],
+      "attachments": [],
+      "comments": [
+        {
+          "id": 1,
+          "author": 5,
+          "content": "Need to test file type validation",
+          "timestamp": "2023-10-05T10:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Setup S3 bucket", "completed": true},
+        {"item": "Implement upload endpoint", "completed": true},
+        {"item": "Add file validation", "completed": true},
+        {"item": "Implement delete functionality", "completed": false}
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Create file upload UI component",
+      "description": "Build drag-and-drop file upload component",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 5,
+      "estimatedHours": 8,
+      "loggedHours": 6,
+      "createdAt": "2023-09-25T08:00:00Z",
+      "updatedAt": "2024-01-09T10:00:00Z",
+      "dueDate": "2024-02-05T23:59:59Z",
+      "tags": ["frontend", "react", "ui"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Create drag-drop interface", "completed": true},
+        {"item": "Add progress bar", "completed": true},
+        {"item": "Error handling", "completed": false}
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Setup monitoring and logging",
+      "description": "Implement comprehensive monitoring with ELK stack",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 1,
+      "projectId": 1,
+      "storyPoints": 13,
+      "estimatedHours": 20,
+      "loggedHours": 14,
+      "createdAt": "2023-08-15T08:00:00Z",
+      "updatedAt": "2024-01-08T16:00:00Z",
+      "dueDate": "2024-02-15T23:59:59Z",
+      "tags": ["devops", "monitoring", "logging"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Setup Elasticsearch", "completed": true},
+        {"item": "Configure Logstash", "completed": true},
+        {"item": "Setup Kibana dashboards", "completed": false}
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Implement search functionality",
+      "description": "Add full-text search for tasks with Elasticsearch",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 16,
+      "loggedHours": 10,
+      "createdAt": "2023-10-01T08:00:00Z",
+      "updatedAt": "2024-01-09T12:00:00Z",
+      "dueDate": "2024-02-20T23:59:59Z",
+      "tags": ["backend", "search", "elasticsearch"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Setup Elasticsearch index", "completed": true},
+        {"item": "Implement search API", "completed": true},
+        {"item": "Add filters", "completed": false}
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Create search UI component",
+      "description": "Build search bar with suggestions and filters",
+      "priority": "Medium",
+      "status": "Not Started",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 5,
+      "estimatedHours": 8,
+      "loggedHours": 0,
+      "createdAt": "2023-10-05T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-02-25T23:59:59Z",
+      "tags": ["frontend", "search"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Design search interface", "completed": false},
+        {"item": "Implement typeahead", "completed": false},
+        {"item": "Add result highlighting", "completed": false}
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Build comment system",
+      "description": "Implement threaded comments with mentions and rich text",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 16,
+      "loggedHours": 11,
+      "createdAt": "2023-10-15T08:00:00Z",
+      "updatedAt": "2024-01-10T13:00:00Z",
+      "dueDate": "2024-02-28T23:59:59Z",
+      "tags": ["backend", "comments", "database"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Design database schema", "completed": true},
+        {"item": "Implement API endpoints", "completed": true},
+        {"item": "Add mention system", "completed": false}
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Design comment UI",
+      "description": "Create comment component with rich text editing",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 14,
+      "loggedHours": 9,
+      "createdAt": "2023-10-20T08:00:00Z",
+      "updatedAt": "2024-01-09T11:00:00Z",
+      "dueDate": "2024-03-05T23:59:59Z",
+      "tags": ["frontend", "ui", "react"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Create comment form", "completed": true},
+        {"item": "Add rich text editor", "completed": true},
+        {"item": "Implement reply threading", "completed": false}
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Implement user roles and permissions",
+      "description": "Setup RBAC system with granular permissions",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 1,
+      "projectId": 1,
+      "storyPoints": 13,
+      "estimatedHours": 24,
+      "loggedHours": 18,
+      "createdAt": "2023-11-01T08:00:00Z",
+      "updatedAt": "2024-01-10T14:00:00Z",
+      "dueDate": "2024-03-10T23:59:59Z",
+      "tags": ["backend", "security", "permissions"],
+      "attachments": [],
+      "comments": [
+        {
+          "id": 1,
+          "author": 1,
+          "content": "Make sure to document all permission levels",
+          "timestamp": "2023-11-05T09:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Design permission model", "completed": true},
+        {"item": "Implement role management", "completed": true},
+        {"item": "Add permission checks", "completed": true},
+        {"item": "Create admin panel", "completed": false}
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Create admin dashboard",
+      "description": "Build admin interface for user and system management",
+      "priority": "Medium",
+      "status": "Not Started",
+      "assigneeId": 4,
+      "reporterId": 1,
+      "projectId": 1,
+      "storyPoints": 13,
+      "estimatedHours": 20,
+      "loggedHours": 0,
+      "createdAt": "2023-11-10T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-03-20T23:59:59Z",
+      "tags": ["frontend", "admin", "dashboard"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Design admin interface", "completed": false},
+        {"item": "User management page", "completed": false},
+        {"item": "System settings page", "completed": false}
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Implement analytics and reporting",
+      "description": "Build analytics dashboard with task metrics and reports",
+      "priority": "Medium",
+      "status": "Not Started",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 13,
+      "estimatedHours": 20,
+      "loggedHours": 0,
+      "createdAt": "2023-11-15T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-03-25T23:59:59Z",
+      "tags": ["backend", "analytics", "reporting"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Design data model", "completed": false},
+        {"item": "Implement aggregations", "completed": false},
+        {"item": "Create report generation", "completed": false}
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Build analytics UI",
+      "description": "Create charts and visualizations for analytics",
+      "priority": "Medium",
+      "status": "Not Started",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 14,
+      "loggedHours": 0,
+      "createdAt": "2023-11-20T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-03-30T23:59:59Z",
+      "tags": ["frontend", "charts", "visualization"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Choose charting library", "completed": false},
+        {"item": "Build dashboard layout", "completed": false},
+        {"item": "Implement export feature", "completed": false}
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Implement activity feed",
+      "description": "Create activity stream showing all task updates",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 14,
+      "loggedHours": 10,
+      "createdAt": "2023-11-25T08:00:00Z",
+      "updatedAt": "2024-01-08T15:00:00Z",
+      "dueDate": "2024-04-05T23:59:59Z",
+      "tags": ["backend", "activity", "feed"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Design schema", "completed": true},
+        {"item": "Implement event logging", "completed": true},
+        {"item": "Add filtering", "completed": false}
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Create activity feed UI",
+      "description": "Build activity feed component with pagination",
+      "priority": "Medium",
+      "status": "Not Started",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 5,
+      "estimatedHours": 10,
+      "loggedHours": 0,
+      "createdAt": "2023-12-01T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-04-10T23:59:59Z",
+      "tags": ["frontend", "ui", "feed"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Design feed layout", "completed": false},
+        {"item": "Implement timeline", "completed": false},
+        {"item": "Add real-time updates", "completed": false}
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Implement export to PDF",
+      "description": "Add functionality to export tasks and reports as PDF",
+      "priority": "Low",
+      "status": "Not Started",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 5,
+      "estimatedHours": 10,
+      "loggedHours": 0,
+      "createdAt": "2023-12-05T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-04-15T23:59:59Z",
+      "tags": ["backend", "export", "pdf"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Choose PDF library", "completed": false},
+        {"item": "Implement export endpoint", "completed": false},
+        {"item": "Add templating", "completed": false}
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Build iOS app",
+      "description": "Create native iOS application for TaskFlow",
+      "priority": "High",
+      "status": "Not Started",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 2,
+      "storyPoints": 21,
+      "estimatedHours": 40,
+      "loggedHours": 0,
+      "createdAt": "2023-12-10T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-05-31T23:59:59Z",
+      "tags": ["mobile", "ios", "native"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Setup Xcode project", "completed": false},
+        {"item": "Design UI in SwiftUI", "completed": false},
+        {"item": "Implement API client", "completed": false}
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Build Android app",
+      "description": "Create native Android application for TaskFlow",
+      "priority": "High",
+      "status": "Not Started",
+      "assigneeId": 4,
+      "reporterId": 6,
+      "projectId": 2,
+      "storyPoints": 21,
+      "estimatedHours": 40,
+      "loggedHours": 0,
+      "createdAt": "2023-12-10T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-05-31T23:59:59Z",
+      "tags": ["mobile", "android", "native"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Setup Android project", "completed": false},
+        {"item": "Design UI in Jetpack Compose", "completed": false},
+        {"item": "Implement API client", "completed": false}
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Implement background sync",
+      "description": "Add offline capability with background synchronization",
+      "priority": "Medium",
+      "status": "Not Started",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 2,
+      "storyPoints": 13,
+      "estimatedHours": 20,
+      "loggedHours": 0,
+      "createdAt": "2023-12-15T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-04-30T23:59:59Z",
+      "tags": ["mobile", "backend", "sync"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Design sync algorithm", "completed": false},
+        {"item": "Implement conflict resolution", "completed": false},
+        {"item": "Add offline queue", "completed": false}
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Setup CI/CD pipeline",
+      "description": "Implement automated testing and deployment pipeline",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 1,
+      "projectId": 3,
+      "storyPoints": 13,
+      "estimatedHours": 20,
+      "loggedHours": 15,
+      "createdAt": "2023-12-20T08:00:00Z",
+      "updatedAt": "2024-01-10T16:00:00Z",
+      "dueDate": "2024-02-01T23:59:59Z",
+      "tags": ["devops", "ci/cd", "automation"],
+      "attachments": [
+        {"id": 1, "name": "pipeline_config.yml", "url": "https://example.com/config.yml", "uploadedAt": "2024-01-05T14:00:00Z"}
+      ],
+      "comments": [],
+      "checklist": [
+        {"item": "Setup GitHub Actions", "completed": true},
+        {"item": "Configure test workflow", "completed": true},
+        {"item": "Setup deployment workflow", "completed": false}
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Document API endpoints",
+      "description": "Create comprehensive API documentation with examples",
+      "priority": "Medium",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 6,
+      "projectId": 3,
+      "storyPoints": 8,
+      "estimatedHours": 12,
+      "loggedHours": 8,
+      "createdAt": "2024-01-01T08:00:00Z",
+      "updatedAt": "2024-01-10T10:00:00Z",
+      "dueDate": "2024-02-01T23:59:59Z",
+      "tags": ["documentation", "api"],
+      "attachments": [
+        {"id": 1, "name": "openapi_spec.json", "url": "https://example.com/spec.json", "uploadedAt": "2024-01-08T14:00:00Z"}
+      ],
+      "comments": [],
+      "checklist": [
+        {"item": "Write endpoint descriptions", "completed": true},
+        {"item": "Add request/response examples", "completed": true},
+        {"item": "Document error codes", "completed": false}
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Create user documentation",
+      "description": "Write comprehensive user guide and tutorials",
+      "priority": "Medium",
+      "status": "Not Started",
+      "assigneeId": 2,
+      "reporterId": 6,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 16,
+      "loggedHours": 0,
+      "createdAt": "2024-01-05T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-02-10T23:59:59Z",
+      "tags": ["documentation", "user-guide"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Write getting started guide", "completed": false},
+        {"item": "Create video tutorials", "completed": false},
+        {"item": "Add FAQ section", "completed": false}
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Setup staging environment",
+      "description": "Configure staging server for testing before production",
+      "priority": "High",
+      "status": "Completed",
+      "assigneeId": 3,
+      "reporterId": 1,
+      "projectId": 3,
+      "storyPoints": 5,
+      "estimatedHours": 8,
+      "loggedHours": 7,
+      "createdAt": "2023-08-20T08:00:00Z",
+      "updatedAt": "2023-09-01T14:00:00Z",
+      "dueDate": "2023-09-01T23:59:59Z",
+      "tags": ["devops", "infrastructure", "staging"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Provision servers", "completed": true},
+        {"item": "Configure SSL", "completed": true},
+        {"item": "Setup database", "completed": true}
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Performance testing",
+      "description": "Conduct load testing and performance optimization",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 5,
+      "reporterId": 2,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 16,
+      "loggedHours": 10,
+      "createdAt": "2023-12-10T08:00:00Z",
+      "updatedAt": "2024-01-09T15:00:00Z",
+      "dueDate": "2024-02-05T23:59:59Z",
+      "tags": ["testing", "performance", "qa"],
+      "attachments": [],
+      "comments": [
+        {
+          "id": 1,
+          "author": 2,
+          "content": "Target at least 1000 req/sec",
+          "timestamp": "2023-12-15T10:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Setup testing environment", "completed": true},
+        {"item": "Run load tests", "completed": true},
+        {"item": "Identify bottlenecks", "completed": true},
+        {"item": "Optimize", "completed": false}
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Security penetration testing",
+      "description": "Conduct security audit and penetration testing",
+      "priority": "High",
+      "status": "Not Started",
+      "assigneeId": 5,
+      "reporterId": 1,
+      "projectId": 4,
+      "storyPoints": 13,
+      "estimatedHours": 24,
+      "loggedHours": 0,
+      "createdAt": "2024-01-01T08:00:00Z",
+      "updatedAt": "2024-01-01T08:00:00Z",
+      "dueDate": "2024-03-01T23:59:59Z",
+      "tags": ["security", "testing", "qa"],
+      "attachments": [],
+      "comments": [],
+      "checklist": [
+        {"item": "Review authentication", "completed": false},
+        {"item": "Check authorization", "completed": false},
+        {"item": "Test API endpoints", "completed": false},
+        {"item": "Generate report", "completed": false}
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Fix database query performance",
+      "description": "Optimize slow database queries and add missing indexes",
+      "priority": "High",
+      "status": "In Progress",
+      "assigneeId": 3,
+      "reporterId": 5,
+      "projectId": 1,
+      "storyPoints": 8,
+      "estimatedHours": 12,
+      "loggedHours": 9,
+      "createdAt": "2024-01-05T08:00:00Z",
+      "updatedAt": "2024-01-10T11:00:00Z",
+      "dueDate": "2024-01-20T23:59:59Z",
+      "tags": ["bug", "database", "performance"],
+      "attachments": [
+        {"id": 1, "name": "query_analysis.sql", "url": "https://example.com/analysis.sql", "uploadedAt": "2024-01-08T14:00:00Z"}
+      ],
+      "comments": [
+        {
+          "id": 1,
+          "author": 5,
+          "content": "Query time reduced from 2s to 200ms!",
+          "timestamp": "2024-01-10T11:00:00Z"
+        }
+      ],
+      "checklist": [
+        {"item": "Profile queries", "completed": true},
+        {"item": "Add indexes", "completed": true},
+        {"item": "Rewrite slow queries", "completed": true}
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 3,
+      "type": "task_assigned",
+      "title": "New task assigned",
+      "message": "You have been assigned to 'Create REST API endpoints'",
+      "taskId": 4,
+      "read": false,
+      "createdAt": "2024-01-10T15:30:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 4,
+      "type": "task_updated",
+      "title": "Task updated",
+      "message": "Task 'Design dashboard layout' has been marked as completed",
+      "taskId": 7,
+      "read": true,
+      "createdAt": "2023-06-28T15:00:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 5,
+      "type": "comment_mentioned",
+      "title": "You were mentioned",
+      "message": "Alex mentioned you in 'Implement user authentication'",
+      "taskId": 3,
+      "read": false,
+      "createdAt": "2024-01-09T10:00:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "type": "task_due_soon",
+      "title": "Task due soon",
+      "message": "Performance testing is due in 3 days",
+      "taskId": 39,
+      "read": true,
+      "createdAt": "2024-01-06T08:00:00Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "type": "team_notification",
+      "title": "Team update",
+      "message": "New member added to Backend Team",
+      "teamId": 1,
+      "read": false,
+      "createdAt": "2024-01-10T14:00:00Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": 1,
+      "userId": 3,
+      "type": "task_created",
+      "title": "Created task",
+      "description": "John Doe created 'Setup project repository'",
+      "taskId": 1,
+      "timestamp": "2023-06-01T08:00:00Z"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "type": "task_completed",
+      "title": "Completed task",
+      "description": "Alex Rodriguez completed 'Setup project repository'",
+      "taskId": 1,
+      "timestamp": "2023-06-05T16:30:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 6,
+      "type": "comment_added",
+      "title": "Added comment",
+      "description": "Sarah Chen added a comment to 'Design database schema'",
+      "taskId": 2,
+      "timestamp": "2023-06-05T12:00:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 4,
+      "type": "task_updated",
+      "title": "Updated task",
+      "description": "Emily Watson updated 'Create frontend components library'",
+      "taskId": 6,
+      "timestamp": "2024-01-09T14:20:00Z"
+    },
+    {
+      "id": 5,
+      "userId": 5,
+      "type": "attachment_added",
+      "title": "Added attachment",
+      "description": "Michael Park added attachment to 'Write backend unit tests'",
+      "taskId": 10,
+      "timestamp": "2023-12-20T10:00:00Z"
+    },
+    {
+      "id": 6,
+      "userId": 1,
+      "type": "task_assigned",
+      "title": "Task assigned",
+      "description": "John Doe assigned 'API Integration' project",
+      "projectId": 3,
+      "timestamp": "2023-07-10T09:15:00Z"
+    }
+  ]
+}

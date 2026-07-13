@@ -1,0 +1,12 @@
+<nav class="app-navbar">
+    <app-navbar-title>{{ title }}</app-navbar-title>
+    <div class="flex-seperator"></div>
+    @if(links.length > 0) {
+        <ul class="app-links">
+            @for (item of links; track item.title) {
+                <app-navbar-link [fragments]="item.linkFragments" [title]="item.title">
+                </app-navbar-link>
+            }
+        </ul>
+    }
+</nav>

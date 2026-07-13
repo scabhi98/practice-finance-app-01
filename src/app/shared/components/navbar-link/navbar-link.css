@@ -1,0 +1,13 @@
+.app-link {
+    height: 100%;
+
+    a {
+        text-align: center;
+    }
+
+    &:hover {
+        border: 1px solid white;
+        transition-duration: 400ms;
+        padding: 8px 10px;
+    }
+}
